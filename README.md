@@ -1,5 +1,7 @@
-# Kenta Kase
+# ECO-SYS Data Integration Fabric
 
-![ Kenta Kase ](https://github.com/Kesin11.png?size=200)
+**Domain:** Cloud and system architecture
 
-GitHub profile: https://github.com/Kesin11
+**Project concept:** Define modular service boundaries, API contracts, event flows, observability, and deployment patterns.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
