@@ -1,2 +1,5 @@
-# Stars-Kesin11
-GitHub Stars profile: Kenta Kase (@Kesin11)
+# Kenta Kase
+
+![ Kenta Kase ](https://github.com/Kesin11.png?size=200)
+
+GitHub profile: https://github.com/Kesin11
