@@ -1,5 +1,5 @@
 {
-  "name": "eco-data-integration-fabric",
+  "name": "@eco/data-integration-fabric",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
